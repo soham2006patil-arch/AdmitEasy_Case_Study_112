@@ -4,21 +4,19 @@
 
 The university in this case study handles 38,000 applications across 60 programmes each year. After manual eligibility checks led to 420 late rejections, the admissions team needed a way to explain each decision. AdmitEasy records the facts the applicant submitted, the rule version the department approved and the reason for the outcome.
 
-[Read the requirements](output/pdf/01_AdmitEasy_SRS.pdf) · [Explore the UML diagrams](#uml-diagrams) · [Review the test results](#eligibility-tests)
+[Read the requirements](Documents/00_AdmitEasy_Requirements_Baseline.pdf) · [Explore the UML diagrams](#uml-diagrams) · [Review the test results](#eligibility-tests)
 
 ## Documents
 
-Choose **View PDF** to read a document on GitHub or **Download Word** to get the editable original.
-
-| Document | Read online | Editable file |
-| --- | --- | --- |
-| Requirements baseline for review · 12 pages | [View PDF](output/pdf/01_AdmitEasy_SRS.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/01_AdmitEasy_SRS.docx) |
-| Software requirements specification · 8 pages | [View PDF](output/pdf/Word/01_AdmitEasy_SRS.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/Word/01_AdmitEasy_SRS.docx) |
-| UML design package | [View PDF](output/pdf/Word/02_AdmitEasy_UML.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/Word/02_AdmitEasy_UML.docx) |
-| Project plan and schedule | [View PDF](output/pdf/Word/03_AdmitEasy_Project_Plan.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/Word/03_AdmitEasy_Project_Plan.docx) |
-| Stakeholder register | [View PDF](output/pdf/Word/04_AdmitEasy_Stakeholders.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/Word/04_AdmitEasy_Stakeholders.docx) |
-| Test plan and evidence | [View PDF](output/pdf/Word/05_AdmitEasy_Test_Evidence.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/Word/05_AdmitEasy_Test_Evidence.docx) |
-| Risk register and closure note | [View PDF](output/pdf/Word/06_AdmitEasy_Risk_and_Closure.pdf) | [Download Word](https://raw.githubusercontent.com/soham2006patil-arch/AdmitEasy_Case_Study_112/main/Word/06_AdmitEasy_Risk_and_Closure.docx) |
+| Document (PDF) | Pages |
+| --- | ---: |
+| [Requirements baseline for review](Documents/00_AdmitEasy_Requirements_Baseline.pdf) | 12 |
+| [Software requirements specification](Documents/01_AdmitEasy_SRS.pdf) | 8 |
+| [UML design package](Documents/02_AdmitEasy_UML.pdf) | 6 |
+| [Project plan and schedule](Documents/03_AdmitEasy_Project_Plan.pdf) | 6 |
+| [Stakeholder register](Documents/04_AdmitEasy_Stakeholders.pdf) | 3 |
+| [Test plan and evidence](Documents/05_AdmitEasy_Test_Evidence.pdf) | 8 |
+| [Risk register and closure note](Documents/06_AdmitEasy_Risk_and_Closure.pdf) | 5 |
 
 ## UML diagrams
 
